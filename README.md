@@ -17,3 +17,7 @@ created in [soundbox](https://sb.bitsnbites.eu/) (that sadly didn't fit the game
 **Many thanks** to @jacklehamster for helping with soundbox, and   
 IVB, Reisor, Caldo & co. for testing the game and all the lovely  
 contestants that share their wisdom and help over Discord.  
+
+## Open Web Arcade build
+
+This fork is hosted at https://openwebarcade.com/games/feast-night. Original game and code by Almar Suarez, MIT licensed (see LICENSE). The `owa/` folder is the static build used there, with relative paths and no outside requests; `build-owa.sh` recreates it.
